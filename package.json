@@ -1,0 +1,48 @@
+{
+  "name": "envato-mcp",
+  "version": "0.1.0",
+  "description": "Model Context Protocol (MCP) server for the Envato API — catalog search, author stats, buyer purchases, and account info.",
+  "type": "module",
+  "bin": {
+    "envato-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "envato",
+    "modelcontextprotocol",
+    "model-context-protocol",
+    "themeforest",
+    "codecanyon",
+    "ai",
+    "llm"
+  ],
+  "author": "Scott McAuley",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "@types/node": "^20.14.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^9.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.5.0"
+  }
+}
